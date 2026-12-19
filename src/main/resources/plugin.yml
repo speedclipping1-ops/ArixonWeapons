@@ -1,0 +1,10 @@
+name: ArixonWeapons
+version: 3.0
+main: com.custom.weapons.ArixonWeaponsPlugin
+api-version: '26.3'
+description: ArixonWeapons v3.0 - 3D Legendary SMP Weapons with Double Abilities & Coordinate Rituals
+commands:
+  giveweapon:
+    description: Admin command to spawn an ArixonWeapons legendary weapon
+    usage: /giveweapon <spear|hammer|sword|scythe|bow>
+    permission: arixonweapons.admin
